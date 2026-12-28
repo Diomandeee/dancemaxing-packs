@@ -1,0 +1,58 @@
+[
+ {
+  "id": "boom-bap-88-owned",
+  "name": "Boom Bap",
+  "bpm": 88.0,
+  "zipBytes": 220398683,
+  "sha256": "1779c8662dd145cc35924132ee30753915253501561f020e15396f4f9bc811d0",
+  "url": "https://github.com/Diomandeee/dancemaxing-packs/releases/download/packs-v1/boom-bap-88-owned.zip"
+ },
+ {
+  "id": "electro-140-owned",
+  "name": "Electro",
+  "bpm": 140.0,
+  "zipBytes": 144568652,
+  "sha256": "dc69553398ad73cb3a1e76e6351e8a0e764055cd325f26380afd1b12aabae98a",
+  "url": "https://github.com/Diomandeee/dancemaxing-packs/releases/download/packs-v1/electro-140-owned.zip"
+ },
+ {
+  "id": "breaks-145-owned",
+  "name": "Breaks",
+  "bpm": 145.0,
+  "zipBytes": 140747234,
+  "sha256": "6fa02652bce846762374a045f1668c4e4d121e910929456125353c99a650ee93",
+  "url": "https://github.com/Diomandeee/dancemaxing-packs/releases/download/packs-v1/breaks-145-owned.zip"
+ },
+ {
+  "id": "house-124-owned",
+  "name": "House",
+  "bpm": 124.0,
+  "zipBytes": 144893639,
+  "sha256": "71211a2f9d3a575e593df10af775f41373dbe4ce00c6c14ef7e4f1cf5547925d",
+  "url": "https://github.com/Diomandeee/dancemaxing-packs/releases/download/packs-v1/house-124-owned.zip"
+ },
+ {
+  "id": "deep-house-125-owned",
+  "name": "Deep House",
+  "bpm": 125.0,
+  "zipBytes": 72383917,
+  "sha256": "49817247e0a6329e71865183eca8ea9efce7f0ea70f769f956447e3b216a3854",
+  "url": "https://github.com/Diomandeee/dancemaxing-packs/releases/download/packs-v1/deep-house-125-owned.zip"
+ },
+ {
+  "id": "ghetto-house-140-owned",
+  "name": "Ghetto House",
+  "bpm": 140.0,
+  "zipBytes": 60512463,
+  "sha256": "29631cdff2067453ee01f8b89aa3d4991f0cf7a329d80136ce99d6076ef08bda",
+  "url": "https://github.com/Diomandeee/dancemaxing-packs/releases/download/packs-v1/ghetto-house-140-owned.zip"
+ },
+ {
+  "id": "juke-130-owned",
+  "name": "Juke",
+  "bpm": 130.0,
+  "zipBytes": 64131948,
+  "sha256": "ebf2f5e1a4767c99e95cd9d53b41f65db35a162c16eb07cc0aaa954f8278df0b",
+  "url": "https://github.com/Diomandeee/dancemaxing-packs/releases/download/packs-v1/juke-130-owned.zip"
+ }
+]
